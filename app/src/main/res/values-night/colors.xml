@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FFFFFFFF</color> <!-- Մութ ռեժիմում սև տեքստը դառնում է սպիտակ -->
+    <color name="white">#121212</color> <!-- Սպիտակ ֆոնը դառնում է մութ մոխրագույն -->
+    <color name="primary_green">#81C784</color>
+    <color name="dark_green">#C8E6C9</color>
+    <color name="light_green">#1B5E20</color> <!-- Բաց կանաչ ֆոնը դառնում է մուգ կանաչ -->
+    <color name="navbar_green">#1B5E20</color>
+    <color name="text_secondary">#B0B0B0</color>
+    <color name="card_background">#1E1E1E</color>
+    <color name="background_light">#121212</color>
+</resources>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ripple xmlns:android="http://schemas.android.com/apk/res/android"
+    android:color="#40FFFFFF">
+    <item>
+        <layer-list>
+            <!-- Outer Ring -->
+            <item>
+                <shape android:shape="oval">
+                    <stroke
+                        android:width="4dp"
+                        android:color="@color/white" />
+                </shape>
+            </item>
+            <!-- Inner Circle -->
+            <item android:top="8dp" android:bottom="8dp" android:left="8dp" android:right="8dp">
+                <shape android:shape="oval">
+                    <solid android:color="@color/white" />
+                </shape>
+            </item>
+        </layer-list>
+    </item>
+</ripple>

@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "135720357627",
+    "project_id": "agromind707",
+    "storage_bucket": "agromind707.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:135720357627:android:1c754ba50aef5de8156a5e",
+        "android_client_info": {
+          "package_name": "seyran.meliqyan.agromind"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "135720357627-0p7iqqj7a9r120e8fbjc6qdhr0o2vt1s.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "seyran.meliqyan.agromind",
+            "certificate_hash": "e9f0f5c738456ace8387737f6c1bc7b309d98ee4"
+          }
+        },
+        {
+          "client_id": "135720357627-1g4vts3j8r0b0sete282hfu7gcmf78jn.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCoCqnPXUGh1GXI6XXGfXI6QlwwSLVKSWo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "135720357627-1g4vts3j8r0b0sete282hfu7gcmf78jn.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
